@@ -6,3 +6,16 @@ urunler = {
 }
 for urun in urunler:
 print(urun[0], urun[1], urun[2], "adet")
+if urun[2] <5:
+  print("Kritik stok")
+def satis_yap():
+ad = input("Ürün adı")
+adet = int(input("satis miktarı:))
+   for urun in urunler:
+      if urun[0] == ad:
+        if 0 adet <= urun[2]:
+          urun[2] -= adet   
+         return adet * urun[1]
+else:
+print("Gecersiz miktar veya yetersiz stok!)
+      return 0
