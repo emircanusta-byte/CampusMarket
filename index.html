@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="CampusMarket — kampüs marketiniz için pratik stok ve satış takibi.">
+  <title>CampusMarket — Kampüs marketiniz</title>
+  <style>
+    :root{color-scheme:light;--ink:#17211b;--muted:#758078;--line:#e7ebe5;--paper:#fff;--bg:#f6f7f2;--green:#216b4b;--green-dark:#174c37;--mint:#e7f2e9;--orange:#c97936;--red:#c45145;--shadow:0 12px 34px rgba(27,48,35,.07)}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:28px 30px 60px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:50px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;font-size:19px;letter-spacing:-.5px}.logo{width:39px;height:39px;border-radius:13px;background:var(--green);display:grid;place-items:center;color:#fff}.logo svg{width:22px}.top-note{color:var(--muted);font-size:13px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px}.eyebrow{display:flex;align-items:center;gap:8px;color:var(--green);text-transform:uppercase;letter-spacing:1.5px;font-weight:750;font-size:11px}.eyebrow:before{content:"";width:7px;height:7px;background:#65a576;border-radius:50%}h1{font-size:clamp(34px,5vw,51px);letter-spacing:-2.7px;line-height:1.05;margin:12px 0 10px}.hero p{margin:0;color:var(--muted);font-size:16px}.date-pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 15px;color:#58635a;font-size:13px;white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:20px 21px;box-shadow:0 2px 6px rgba(27,48,35,.02)}.stat-head{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}.stat-icon{width:34px;height:34px;border-radius:11px;background:var(--mint);display:grid;place-items:center;color:var(--green)}.stat-icon svg{width:18px;height:18px}.stat-value{font-size:29px;font-weight:750;letter-spacing:-1px;margin-top:12px}.stat-foot{font-size:12px;color:var(--muted);margin-top:2px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:20px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.inventory{overflow:hidden}.panel-heading{padding:21px 23px 17px;display:flex;justify-content:space-between;align-items:center;gap:12px}.panel-heading h2{font-size:17px;letter-spacing:-.4px;margin:0}.panel-heading p{color:var(--muted);font-size:12px;margin:4px 0 0}.search{position:relative}.search input{width:205px;border:1px solid var(--line);background:#fafbf9;border-radius:10px;padding:10px 12px 10px 34px;outline:none;font-size:13px}.search input:focus,.field input:focus,.field select:focus{border-color:#85b495;box-shadow:0 0 0 3px rgba(33,107,75,.09)}.search svg{position:absolute;left:11px;top:11px;width:15px;color:#89928b}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}thead{background:#fafbf9}th{text-align:left;padding:11px 22px;color:#889188;text-transform:uppercase;letter-spacing:.8px;font-size:10px;font-weight:700}td{padding:14px 22px;border-top:1px solid #f0f2ef;font-size:13px}.product{display:flex;align-items:center;gap:11px;font-weight:650}.product-icon{width:34px;height:34px;border-radius:11px;background:#f1f3eb;display:grid;place-items:center;font-size:17px}.price{font-weight:650}.stock{display:flex;align-items:center;gap:7px}.stock-dot{width:7px;height:7px;border-radius:50%;background:#64a579}.stock.low .stock-dot{background:#e2a04e}.stock.critical .stock-dot{background:var(--red)}.badge{border-radius:999px;padding:4px 9px;font-size:10px;font-weight:700}.badge.ok{background:#eaf4ed;color:#34724d}.badge.low{background:#fff3e5;color:#a76522}.badge.critical{background:#fcecea;color:#b3483d}.empty{text-align:center;color:var(--muted);padding:36px 12px}.right-col{display:grid;gap:18px}.sale-card{padding:21px}.sale-title{display:flex;align-items:center;gap:11px;margin-bottom:19px}.sale-mark{width:38px;height:38px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center}.sale-mark svg{width:19px}.sale-title h2{margin:0;font-size:16px}.sale-title p{margin:2px 0 0;color:var(--muted);font-size:12px}.field{margin-bottom:13px}.field label{display:block;color:#59635b;font-size:12px;font-weight:650;margin-bottom:6px}.field input,.field select{width:100%;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink);outline:none}.sale-total{display:flex;justify-content:space-between;align-items:center;padding:13px 0 15px;margin-top:3px;border-top:1px dashed #e2e8e1;color:var(--muted);font-size:13px}.sale-total strong{font-size:18px;color:var(--ink)}.primary{width:100%;border:0;border-radius:11px;background:var(--green);color:#fff;padding:12px 14px;font-weight:700;transition:background .15s,transform .15s}.primary:hover{background:var(--green-dark);transform:translateY(-1px)}.primary:disabled{background:#aab8ad;cursor:not-allowed;transform:none}.hint{font-size:11px;color:var(--muted);text-align:center;margin:10px 0 0}.activity{padding:19px 21px}.activity-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.activity h2{font-size:15px;margin:0}.activity-head span{font-size:11px;color:var(--muted)}.activity-list{display:grid;gap:12px}.activity-item{display:flex;align-items:center;gap:10px}.activity-symbol{width:31px;height:31px;border-radius:10px;background:#edf5ee;color:var(--green);display:grid;place-items:center;font-size:15px}.activity-copy{min-width:0;flex:1}.activity-copy strong{display:block;font-size:12px;overflow:hidden;text-overflow:ellipsis}.activity-copy span{display:block;font-size:10px;color:var(--muted);margin-top:1px}.activity-amount{font-weight:700;font-size:12px;color:var(--green)}.activity-empty{color:var(--muted);font-size:12px;padding:5px 0}.footnote{color:#8a938c;font-size:11px;text-align:center;margin-top:24px}.toast{position:fixed;right:22px;bottom:22px;padding:13px 17px;background:#193d2d;color:white;border-radius:12px;box-shadow:var(--shadow);font-size:13px;opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:translateY(0)}
+    @media(max-width:850px){.workspace{grid-template-columns:1fr}.right-col{grid-template-columns:1fr 1fr}.stats{gap:10px}.stat{padding:16px}}
+    @media(max-width:600px){.shell{padding:20px 16px 42px}.topbar{margin-bottom:35px}.top-note{display:none}.hero{align-items:flex-start;flex-direction:column;gap:14px;margin-bottom:21px}.date-pill{font-size:12px}.stats{grid-template-columns:1fr;gap:9px}.stat{display:grid;grid-template-columns:1fr auto;align-items:center;padding:13px 16px}.stat-head{display:contents}.stat-head>span:first-child{grid-column:1;grid-row:1;color:var(--muted)}.stat-icon{grid-column:2;grid-row:1 / span 2}.stat-value{grid-column:1;grid-row:2;font-size:23px;margin-top:2px}.stat-foot{display:none}.panel-heading{align-items:flex-start;flex-direction:column;padding:18px}.search,.search input{width:100%}th,td{padding-left:15px;padding-right:15px}.right-col{grid-template-columns:1fr}.inventory .panel-heading{flex-direction:row;align-items:center}.inventory .search{width:48%}.inventory .search input{width:100%}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20H4V10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 20v-6h6v6M8 10h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>CampusMarket</div>
+      <div class="top-note">Kampüs marketiniz, kontrolünüz altında.</div>
+    </header>
+    <section class="hero">
+      <div><div class="eyebrow">Stok yönetimi</div><h1>Merhaba, marketin<br>hazır.</h1><p>Ürünleri takip et, satışları kolayca yönet.</p></div>
+      <div class="date-pill" id="today"></div>
+    </section>
+    <section class="stats" aria-label="Market özeti">
+      <article class="stat"><div class="stat-head"><span>Ürün çeşidi</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m4 7 8-4 8 4v10l-8 4-8-4V7Z"/><path d="m4 7 8 4 8-4M12 11v10"/></svg></span></div><div class="stat-value" id="product-count">—</div><div class="stat-foot">Listelenen ürünler</div></article>
+      <article class="stat"><div class="stat-head"><span>Toplam stok</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19V9m7 10V5m7 14v-7"/><path d="M3 19h18"/></svg></span></div><div class="stat-value" id="stock-count">—</div><div class="stat-foot">Raftaki toplam adet</div></article>
+      <article class="stat"><div class="stat-head"><span>Toplam gelir</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v20m5-16H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span></div><div class="stat-value" id="revenue">—</div><div class="stat-foot">Gerçekleşen satışlardan</div></article>
+    </section>
+    <section class="workspace">
+      <article class="panel inventory">
+        <div class="panel-heading"><div><h2>Ürün envanteri</h2><p>Stok durumunu tek bakışta gör.</p></div><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Ürün ara..." aria-label="Ürün ara"></label></div>
+        <div class="table-wrap"><table><thead><tr><th>Ürün</th><th>Birim fiyat</th><th>Stok</th><th>Durum</th></tr></thead><tbody id="inventory-body"></tbody></table><div class="empty" id="no-results" hidden>Aramana uygun ürün bulunamadı.</div></div>
+      </article>
+      <div class="right-col">
+        <section class="panel sale-card">
+          <div class="sale-title"><div class="sale-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h2l2.2 11h10.5L21 8H7"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg></div><div><h2>Satış kaydet</h2><p>Yeni bir satış işlemi oluştur.</p></div></div>
+          <form id="sale-form">
+            <div class="field"><label for="product">Ürün</label><select id="product" required></select></div>
+            <div class="field"><label for="quantity">Adet</label><input id="quantity" type="number" min="1" step="1" value="1" required></div>
+            <div class="sale-total"><span>Satış tutarı</span><strong id="sale-total">0 TL</strong></div>
+            <button class="primary" id="submit-sale" type="submit">Satışı tamamla</button>
+            <p class="hint">Satışlar bu tarayıcıda saklanır.</p>
+          </form>
+        </section>
+        <section class="panel activity"><div class="activity-head"><h2>Son hareketler</h2><span id="activity-count">Son satışlar</span></div><div class="activity-list" id="activity-list"></div></section>
+      </div>
+    </section>
+    <p class="footnote">CampusMarket · Küçük marketler için sade stok takibi</p>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (() => {
+      const defaults = [
+        {id:1,name:'Kahve',price:45,stock:20,icon:'☕'},
+        {id:2,name:'Sandviç',price:75,stock:15,icon:'🥪'},
+        {id:3,name:'Su',price:10,stock:50,icon:'💧'},
+        {id:4,name:'Çikolata',price:30,stock:4,icon:'🍫'}
+      ];
+      const load = (key, fallback) => { try { const value=localStorage.getItem(key); return value ? JSON.parse(value) : fallback; } catch { return fallback; } };
+      let products=load('campusmarket-products',defaults);
+      let revenue=load('campusmarket-revenue',0);
+      let sales=load('campusmarket-sales',[]);
+      const $=id=>document.getElementById(id);
+      const money=value=>new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0}).format(value)+' TL';
+      $('today').textContent=new Intl.DateTimeFormat('tr-TR',{weekday:'long',day:'numeric',month:'long'}).format(new Date());
+      function render(){
+        $('product-count').textContent=products.length;
+        $('stock-count').textContent=products.reduce((sum,p)=>sum+p.stock,0);
+        $('revenue').textContent=money(revenue);
+        const query=$('search').value.trim().toLocaleLowerCase('tr-TR');
+        const matches=products.filter(p=>p.name.toLocaleLowerCase('tr-TR').includes(query));
+        $('inventory-body').innerHTML=matches.map(p=>{
+          const state=p.stock<5?'critical':p.stock<10?'low':'ok';
+          const label=state==='critical'?'Kritik stok':state==='low'?'Azalıyor':'Yeterli';
+          return `<tr><td><div class="product"><span class="product-icon">${p.icon}</span>${p.name}</div></td><td class="price">${money(p.price)}</td><td><span class="stock ${state}"><i class="stock-dot"></i>${p.stock} adet</span></td><td><span class="badge ${state}">${label}</span></td></tr>`;
+        }).join('');
+        $('no-results').hidden=matches.length>0;
+        $('product').innerHTML=products.map(p=>`<option value="${p.id}" ${p.stock===0?'disabled':''}>${p.name} · ${p.stock} adet</option>`).join('');
+        const active=products.find(p=>p.id===Number($('product').value))||products.find(p=>p.stock>0);
+        const quantity=Number($('quantity').value)||0;
+        $('sale-total').textContent=money((active?.price||0)*quantity);
+        $('submit-sale').disabled=!products.some(p=>p.stock>0);
+        $('activity-count').textContent=sales.length?`${sales.length} işlem`:'Son satışlar';
+        $('activity-list').innerHTML=sales.length?sales.slice(0,4).map(s=>`<div class="activity-item"><div class="activity-symbol">✓</div><div class="activity-copy"><strong>${s.quantity} × ${s.name}</strong><span>${s.time}</span></div><div class="activity-amount">+${money(s.amount)}</div></div>`).join(''):'<div class="activity-empty">Henüz satış yok. İlk satışını kaydet!</div>';
+      }
+      let toastTimer;
+      function notify(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2600);}
+      $('search').addEventListener('input',render);
+      $('product').addEventListener('change',render);
+      $('quantity').addEventListener('input',render);
+      $('sale-form').addEventListener('submit',event=>{
+        event.preventDefault();
+        const item=products.find(p=>p.id===Number($('product').value));
+        const quantity=Number($('quantity').value);
+        if(!item||!Number.isInteger(quantity)||quantity<1){notify('Lütfen geçerli bir adet gir.');return;}
+        if(quantity>item.stock){notify('Yetersiz stok! Mevcut stok: '+item.stock+' adet.');return;}
+        const amount=item.price*quantity;
+        item.stock-=quantity;revenue+=amount;
+        sales.unshift({name:item.name,quantity,amount,time:new Intl.DateTimeFormat('tr-TR',{hour:'2-digit',minute:'2-digit'}).format(new Date())});
+        localStorage.setItem('campusmarket-products',JSON.stringify(products));
+        localStorage.setItem('campusmarket-revenue',JSON.stringify(revenue));
+        localStorage.setItem('campusmarket-sales',JSON.stringify(sales.slice(0,20)));
+        $('quantity').value=1;render();notify('Satış tamamlandı · '+money(amount));
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
